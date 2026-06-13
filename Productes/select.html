@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flex{
+            display: flex;
+            gap: 100px;
+        }
+        .flex1{
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: greenyellow;
+            margin-bottom: 20px;
+        }
+        .flex2{
+            background-color: black;
+            display: flex;
+            margin-left:70px ;
+            width: 200px;
+            gap: 50px;
+            padding-left:20px ;
+            border: 2px solid black;
+
+        }
+        .add,.sub{
+            padding-left: 10px;
+            padding-right: 10px;
+            background-color: white;
+            border: 2px solid black;
+        }
+        #result{
+            color: white;
+        }
+        .container1{
+            width: 400px;
+            height: 500px;
+        }
+        .arrow{
+            font-size: 35px;
+        }
+        #productImage{
+            height: 400px;
+            width: 400px;
+
+        }
+        #productName{
+            height: 40px;
+            background-color: aqua;
+            text-align: center;
+        }
+        .container2{
+            padding-top: 100px;
+            font-size: 25px;
+            width: 400px;
+            margin-top: 50px;
+            height: 400px;
+            padding: 30px;
+            border: 2px solid black;
+        }
+        .list{
+            margin-top: 30px;
+            margin-left: 100px;
+        }
+        .flex01,
+        .flex02,
+        .flex03{
+            display: flex;
+        }
+        .gap1{
+            margin-left: 10px;
+        }
+        .gap2{
+            margin-left: 71px;
+        }
+        .gap3{
+            margin-left: 40px;
+        }
+        button{
+            background-color: rgb(240, 79, 20);
+            border: none;
+            color: white;
+            font-size: 20px;
+            width: 400px;
+            height: 50px;
+            border-radius: 10px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<form id="purchaseForm">
+<div class="flex">
+    <div class="container1">
+        <a href="../Productes/productes.html">
+            <div class="arrow">
+                <i class="fa-solid fa-arrow-left"></i>
+            </div>
+        </a><br>
+
+        <img id="productImage">
+        <h1 id="productName"></h1>
+    </div>
+
+<div class="form">
+    <div class="container2">
+        <div class="flex1">
+            <i class="fa-solid fa-check"></i>
+            <div class="div1">Available for Delivery</div>
+        </div>
+        <div class="flex2">
+            <div class="add" onclick="sub()">-</div>
+            <div id="result">0</div>
+            <div class="sub" onclick="add()">+</div>
+        </div>
+        <div class="list">
+            <div class="flex01">
+                <div>AMOUNT</div>
+                <div class="gap1"> : </div>
+                <div id="amount">0</div>
+            </div>
+            <div class="flex02">
+                <div>GST</div>
+                <div class="gap2"> : </div>
+                <div id="tax">0</div>
+            </div>
+            <div class="flex03">
+                <div>OFFER</div>
+                <div class="gap3"> : </div>
+                <div id="offer">0</div>
+            </div>
+        </div>
+        <h2>Total Amount :<span id="total"></span></h2>
+        <button type="button" onclick="button()">PURCHASE</button>
+    </div>
+<div>
+</div>
+</form>
+<script>
+
+const params = new URLSearchParams(window.location.search);
+document.getElementById("productImage").src =params.get("img");
+document.getElementById("productName").innerText =params.get("name");
+let price = Number(params.get("price"));;
+
+let count = 0;
+function add() {
+    count++;
+    a=price*count;
+    t=Math.round(a/10);
+    o=Math.round(a/20);
+    total=a+t-o;
+    document.getElementById("amount").textContent = a;
+    document.getElementById("tax").textContent =t;
+    document.getElementById("offer").textContent =o;
+    document.getElementById("total").textContent =total;
+    document.getElementById("result").textContent = count;
+}
+function sub() {
+    if(count>=1){
+        count--;
+        a=Math.round(price/count);
+        t=Math.round(a/10);
+        o=Math.round(a/20);
+        if(count===0){
+            a=0;
+            t=0;
+            o=0;
+        }
+        total=a+t-o;
+    }
+    document.getElementById("amount").textContent = a;
+    document.getElementById("tax").textContent = t;
+    document.getElementById("offer").textContent = o;
+    document.getElementById("total").textContent = total;
+    document.getElementById("result").textContent = count;
+}
+
+function button() {
+
+    let productName = document.getElementById("productName").innerText;
+    let quantity = document.getElementById("result").innerText;
+    let price = document.getElementById("total").innerText;
+
+    fetch("database.php", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            productName: productName,
+            quantity: quantity,
+            price: price
+        })
+    });
+
+}
+
+</script>
+</body>
+</html>

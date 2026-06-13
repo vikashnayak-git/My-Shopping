@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script>
+    function Showalrt(){
+        alert("Security Code does not matched. --1");
+    }
+</script>
+</head>
+<body onload="Showalrt()">
+<header class="container">
+    <div class="logo_image">
+        <div>
+	        <div class="logo_str1"></div>
+            <div class="logo_str2"></div>  
+        </div>
+        <div>
+            <div class="logo_str3"></div>
+            <div class="logo_str4"></div>
+        </div>
+    </div>
+    <div class="logo_name">MY <span>SOPPING</span></div>
+
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="../Feature/feature.html">Features</a>
+        <a href="../Productes/productes.html">Productes</a>
+        <a href="../Resource/resource.html">Resources</a>
+    </div>
+</header>
+<section class="section1">
+    <div>
+        <label>A better way to talk<br>with your customers</label>
+        <p>Manage all your customer conversation in one<br>powerful platform that feels just like your inbox</p>
+        <div class="btn">
+            <button type="button" class="b1">Try for free</button>
+            <button type="button" class="b2">Get a Demo</button>
+        </div>
+        <img class="fall" src="../image/Fall.png">
+    </div>
+    <div class="div">
+        <img src="../image/HomeHero.png">
+    </div>
+</section>
+<footer>
+    <div class="">
+        <div style="font-weight: bold;margin-bottom: 15px;">Get to Know Us</div>
+        <div>About Sopping</div>
+        <div>Careers</div>
+        <div>Press Releases</div>
+        <div>Sopping Science</div>
+    </div>
+    <div class="">
+        <div style="font-weight: bold;margin-bottom: 15px;">Connect with Us</div>
+        <div>Facebook</div>
+        <div>Twitter</div>
+        <div>Instagram</div>
+    </div>
+    <div class="">
+        <div style="font-weight: bold;margin-bottom: 15px;">Make Money with Us</div>
+        <div>Sell on Sopping</div>
+        <div>Sell under Sopping Accelerator</div>
+        <div>Protect and Build Your Brand</div>
+        <div>Sopping Global Selling</div>
+        <div>Supply to Sopping</div>
+        <div>Become an Affiliate</div>
+        <div>Fulfilment by Sopping</div>
+        <div>Advertise Your Products</div>
+        <div>Sopping Pay on Merchants</div>
+    </div>
+    <div class="">
+        <div style="font-weight: bold;margin-bottom: 15px;">Let Us Help You</div>
+        <div>Your Account</div>
+        <div>Returns Centre</div>
+        <div>Recalls and Product Safety Alerts</div>
+        <div>100% Purchase Protection</div>
+        <div>Sopping App Download</div>
+        <div>Help</div>
+    </div>
+</footer>
+<script>
+let searchBox = document.getElementById("search");
+
+searchBox.addEventListener("keyup", function () {
+    let searchValue = searchBox.value.toLowerCase();
+
+    let products = document.querySelectorAll(".product");
+
+    products.forEach(function (item) {
+        let text = item.innerText.toLowerCase();
+
+        if (text.includes(searchValue)) {
+            item.style.display = "block";
+        } else {
+            item.style.display = "none";
+        }
+    });
+});
+</script>
+</body>
+</html>

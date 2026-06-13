@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container1{
+    display: flex;
+    text-align: center;
+    gap: 35px;
+    font-size: 20px;
+    position: fixed;
+    top: -0px;
+    z-index: 10;
+    width: 100%;
+    height: 20px;
+    background-color: black;
+    padding: 20px;
+}
+.container1 a{
+    color: rgb(255, 208, 0);
+    text-decoration: none;
+}
+.container1 h3{
+    color: white;
+    font-size: 30px;
+    position: relative;
+    left: -20px;
+    top: -10px;
+}
+.container1 span{
+    color: orange;
+}
+.container1 i{
+    color: rgb(207, 205, 205);
+    font-size: 30px;
+    position: relative;
+    top: -10px;
+}
+.main_section{
+    margin-top: 65px;
+}
+.icon {
+    margin-left: 240px;
+    display: flex;
+    gap: 50px;
+    transform: scale(.65);
+}
+.slide{
+    position: relative;
+    margin-top: 70px;
+    top: -60px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 65px;
+    gap: 20px;
+}
+.div{
+    font-size: 20px;
+    width: 100%;
+    background-color: rgb(253, 236, 236);
+    padding: 15px;
+    border-radius: 10px;
+}
+.sl1 {
+    margin-left: 30px;
+    width: 250px;
+    height: 400px;
+    position: relative;
+    background-color: rgb(238, 233, 233);
+    border: 1px solid black;
+}
+.sl1 .div1{
+    font-size: 20px;
+    text-align: justify;
+    margin-top: 220px;
+    margin-left: 10px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+.sl1 .div1 .star{
+    color:orange;
+}
+.sl1 .div1 .rupee{
+    color: blue;
+}
+.sl1 button{
+    background-color: orange;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    width: 225px;
+    height: 30px;
+}
+.s1,.s2,.s3,.s4,
+.s5,.s6,.s7,.s8,
+.s9,.s10,.s11,.s12,
+.s13,.s14,.s15,.s16,
+.s17,.s18,.s19,.s20 {
+    width: 85%;
+    height: 50%;
+    margin-top: 10px;
+    align-items: center;
+    position: absolute;
+}
+section img{
+    border-radius: 10px 10px 0px 0px;
+    margin-left: 20px;
+    height: 250px;
+    width: 250px;
+}
+section img:hover{
+    transform: scale(1.1);
+}

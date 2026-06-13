@@ -1,0 +1,100 @@
+.container{
+    display: flex;
+    text-align: center;
+    margin-top: -10px;
+    gap: 11px;
+    background-color:  rgb(68, 66, 66);
+    padding: 20px;
+}
+.logo_image{
+    display: flex;
+}
+
+.logo_str1,
+.logo_str2,
+.logo_str3,
+.logo_str4{
+    width:20px;
+    height:20px;
+    background:rgb(116, 116, 247);
+    transform: rotate(95deg);
+}
+
+.logo_str1{
+    border-radius: 50px 50px 0 50px;
+}
+
+.logo_str2{
+    border-radius: 50px 0 50px 50px;
+}
+
+.logo_str3{
+    border-radius: 50px 50px 50px 0;
+}
+
+.logo_str4{
+    border-radius: 0 50px 50px 50px;
+}
+.logo_name{
+    font-size: 35px;
+    color: white;
+}
+.logo_name span{
+    color: orange;
+}
+.nav{
+    margin-top: 10px;
+    margin-left: 100px;
+}
+.nav a{
+    font-size: 22px;
+    text-decoration: none;
+    color: orange;
+    margin-left: 50px;
+
+}
+.section1{
+    display: flex;
+    padding-top: 30px;
+    padding-left: 50px;
+    background: linear-gradient(rgb(169, 169, 249),white);
+    gap:100px;
+}
+.section1 label{
+    font-size: 40px;
+}
+.section1 p{
+    font-size: 20px;
+    color:gray;
+}
+.section1 .btn{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.section1 button{
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+.section1 .b1{
+    color:white;
+    background-color: rgb(71, 71, 223);
+}
+.section1 .b2{
+    color: rgb(71, 71, 223);
+}
+.section1 .fall{
+    height: 200px;
+    position: relative;
+    left: -40px;
+}
+footer{
+    margin-top: 50px;
+    color: white;
+    padding: 50px;
+    background-color: rgb(56, 55, 55);
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}

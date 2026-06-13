@@ -1,0 +1,69 @@
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+.container1{
+    display: flex;
+    text-align: center;
+    gap: 35px;
+    position: fixed;
+    font-size: 20px;
+    top: -0px;
+    z-index: 10;
+    width: 100%;
+    background-color:rgb(97, 97, 97);
+    padding: 20px;
+}
+.container1 a{
+    color: white;
+    text-decoration: none;
+}
+.section1{
+    background: linear-gradient(
+                rgba(0,0,255,0.2),
+                rgba(0,0,255,0.1)
+              ),
+              url("../image/sopping.jpg");
+    width: 110%;
+    height: 700px;
+    background-size:100% 100% ;
+    background-repeat:no-repeat ;
+}
+.section1 h1{
+    color: orange;
+}
+.section1 div{
+    padding: 170px 10px 10px 100px;
+    width: 500px;
+    color: white;
+}
+.section1 button{
+    height: 50px;
+    width: 250px;
+    color: white;
+    border: none;
+    background-color: blue;
+    border-radius: 10px;
+}
+img{
+    width: 101%;
+    height: 130px;
+}
+.section2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px;
+}
+.section2 div{
+    margin-top: 20px;
+}
+.section2 dt{
+    color: blue;
+    font-weight: bold;
+}
+.section2 i{
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    background: rgba(44, 44, 244,.7);
+}
